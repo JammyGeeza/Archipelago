@@ -46,22 +46,16 @@
         <div id="base-header-mobile-menu">
             <a href="/games">Supported Games</a>
             <a href="/dev-games">In-Development games</a>
-            <a href="https://tracker.gregipelago.com/">Poptracker</a>
+            <a href="https://tracker.gregipelago.com/">Web Poptracker</a>
             <a href="/tools/poptracker">Poptracker Guide</a>
             <a href="/tutorial">Setup Guides</a>
             <a href="/faq/en">F.A.Q.</a>
             {% if config.GENERATORS > 0 %}
                 <a href="/generate">Generate Game</a>
             {% endif %}
-<<<<<<< HEAD
             <a href="/uploads">Host Game</a>
             <a href="/user-content">User Content</a>
             <a href="https://discord.com/channels/1338891181752455201" target="_blank">Discord</a>
-=======
-            <a href="/uploads">host game</a>
-            <a href="/user-content">user content</a>
-            <a href="https://discord.com/channels/1338891181752455201" target="_blank">discord</a>
->>>>>>> origin/Gregipelago
         </div>
         {% if today in config.LAUNCH %}
             {% for i in range(10) %}
